@@ -1,16 +1,8 @@
 # Hi, I’m Shiv Murmu
 
-I’m a self-taught Python developer and video editor. I build tools for narration and video production, and I contribute fixes to the libraries behind those workflows.
+I’m a self-taught Python developer and video editor. I build tools that automate parts of audio and video production. I also enjoy tracking down bugs, finding the smallest example that reproduces them, and writing tests to prevent them from coming back.
 
-## [Voice Lab](https://github.com/shiv-murmu/Voice-lab) · Narration on Kaggle
-
-Voice Lab turns a script and a reference recording into a WAV voiceover. The Gradio interface lets you choose between Qwen3-TTS and Chatterbox, adjust pauses, and save a project to finish later.
-
-The engineering challenge was keeping a long script in order while generating sections in parallel. On two T4 GPUs, each worker picks up the next available section. Voice Lab joins the results by script position, even when a later section finishes first. The same notebook runs sequentially on a single T4.
-
-[Get v1.0.0](https://github.com/shiv-murmu/Voice-lab/releases/tag/v1.0.0) · [Try the English and Hindi examples](https://github.com/shiv-murmu/Voice-lab#make-your-first-voiceover) · [Explore the tests](https://github.com/shiv-murmu/Voice-lab/blob/main/tests/test_notebook.py)
-
-## Open-source work
+## Open-source contributions
 
 These are two fixes I’ve submitted for review. Each pull request includes regression tests and details about how the change was checked.
 
@@ -21,4 +13,8 @@ These are two fixes I’ve submitted for review. Each pull request includes regr
 
 ## Tools I use
 
-**Python** · **FFmpeg** · **Gradio** · **Jupyter** · **Kaggle** · **pytest** · **Git**
+**Python** · **Git** · **pytest** · **FFmpeg** · **Jupyter** · **Gradio**
+
+## Side projects
+
+[Voice Lab](https://github.com/shiv-murmu/Voice-lab) is a notebook that generates narration on one or two GPUs and joins the audio in script order.
