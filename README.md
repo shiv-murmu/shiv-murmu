@@ -1,28 +1,34 @@
-# Hi, I’m Shiv Murmu
+# Hi, I’m Shiv Murmu 👋
 
-I’m a self-taught Python developer and video editor with a hands-on background in computer hardware. I build websites, automate repetitive editing tasks, and troubleshoot PCs down to the board level.
+I’m a self-taught **Python developer and video editor**. When I find myself repeating the same steps in an edit, I look for a way to automate them. I’m also comfortable opening up a laptop and tracing a fault down to the board.
 
-I’m interested in junior software development, web development, and IT support roles. I’m also open to freelance web and video projects.
+## 🎙️ Voice Lab · From script to voiceover
 
-## Open-source contributions
+I built [Voice Lab](https://github.com/shiv-murmu/Voice-lab) to turn a script and a short recording into a WAV file ready for the editing timeline. It runs on Kaggle and supports English and Hindi narration.
 
-| Pull request | Problem and proposed fix |
-| --- | --- |
-| [MoviePy #2639](https://github.com/Zulko/moviepy/pull/2639) | FFmpeg reported a video start time of `-0.32` seconds, but MoviePy returned `None`. The patch preserves the minus sign and keeps missing timestamps distinct from zero. |
-| [Chatterbox #608](https://github.com/resemble-ai/chatterbox/pull/608) | A line of spaces became a lone period, and leading spaces changed capitalization. The patch normalizes whitespace before checking for empty text or capitalizing the first letter. |
+**How do you keep a script in order when two GPUs finish at different times?** Voice Lab processes sections in parallel on two T4 GPUs, then stitches the audio together in script order. It also runs on a single T4.
 
-## What I work with
+[Explore the notebook](https://github.com/shiv-murmu/Voice-lab/blob/main/Voice_Lab_Dual_T4.ipynb) · [Make your first voiceover](https://github.com/shiv-murmu/Voice-lab#make-your-first-voiceover)
+
+## 🐛 Two bugs I worked on
+
+**[MoviePy #2639](https://github.com/Zulko/moviepy/pull/2639) · The missing minus sign**  
+FFmpeg reported a start time of `-0.32` seconds. MoviePy returned `None`. My patch preserves negative timestamps and keeps a missing timestamp distinct from zero.
+
+**[Chatterbox #608](https://github.com/resemble-ai/chatterbox/pull/608) · The period that came from nowhere**  
+A line of spaces became a single period. Leading spaces also threw off capitalization. I proposed trimming whitespace before checking for empty text or capitalizing the first letter.
+
+## 🛠️ What I work with
 
 | Area | Hands-on experience |
 | --- | --- |
-| Python | Planning applications, debugging, writing unit tests with pytest, and packaging Windows executables |
-| Web development | Building layouts and animations with HTML and CSS, working with Flask, and configuring hosting and domains |
-| Hardware and IT support | Assembling PCs, diagnosing overheating and component failures, repairing laptops, and troubleshooting Windows with PowerShell |
-| AI applications | Running local models with Ollama and LM Studio, setting up speech models, and managing GPU memory |
-| Video and design | Editing in DaVinci Resolve and Premiere Pro, creating motion graphics in After Effects, and modelling in Blender |
+| Python & web | Testing with pytest, packaging Windows apps, building Flask sites with HTML and CSS, configuring domains and hosting |
+| AI & audio | Setting up Qwen3-TTS and Chatterbox, managing GPU memory, running local models with Ollama and LM Studio |
+| Video & design | Editing in DaVinci Resolve and Premiere Pro, creating motion graphics in After Effects, modelling in Blender |
+| Hardware & IT | Building PCs, tracking down overheating and component failures, repairing laptops, troubleshooting Windows with PowerShell |
 
-## Side projects and interests
+**Currently learning** how to connect software to physical devices with ROS 2, sensors and servo controllers.
 
-[Voice Lab](https://github.com/shiv-murmu/Voice-lab) turns scripts into narration. On two GPUs, it can process sections in parallel and assemble the audio in the original script order.
+---
 
-I’m exploring robotics with ROS 2, sensors, and servo controllers. Long term, I’d like to build a business around tools that bring software and hardware together.
+I’m looking for **junior software development, web development or IT support roles**. I’m also available for freelance web and video projects.
